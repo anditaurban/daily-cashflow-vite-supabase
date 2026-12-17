@@ -1,0 +1,9 @@
+{
+  "appId": "com.cashflow",
+  "appName": "CashFlow",
+  "webDir": "dist",
+  "server": {
+    "url": "https://daily-cashflow-vite-supabase.vercel.app/",
+    "cleartext": true
+  }
+}
